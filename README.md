@@ -257,3 +257,7 @@ MIT - use it however you want.
 **That's it.** Clone it, run 5 commands, start coding 🚀😍.
 
 if something's not working, open an issue. if it helps you, star it on GitHub🙏.
+
+---
+
+Made by [Amin Norollah](https://norollah.com). More of my apps and free tools: [toyfox.app](https://toyfox.app/en/).
